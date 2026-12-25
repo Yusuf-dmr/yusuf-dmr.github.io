@@ -1,1 +1,123 @@
-<h1>Merhaba, demirbasyusuf.com yakında burada!</h1>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yusuf Demirbaş | Kişisel Web Sitesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Profil Alanı -->
+        <header class="card profile-card">
+            <div class="avatar">YD</div>
+            <h1>Yusuf Demirbaş</h1>
+            <p class="subtitle">Elektrik-Elektronik & Bilgisayar Mühendisliği Öğrencisi</p>
+        </header>
+
+        <!-- Sekmeli Menü -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="about">Hakkımda</button>
+            <button class="tab-btn" data-tab="calendar">Takvim</button>
+            <button class="tab-btn" data-tab="plans">Plan & Notlar</button>
+            <button class="tab-btn" data-tab="accounts">Hesaplar</button>
+        </nav>
+
+        <!-- 1. Hakkımda -->
+        <section id="about" class="card tab-content active">
+            <h2>Hakkımda</h2>
+            <p class="bio">
+                Bilecik Şeyh Edebali Üniversitesi'nde Elektrik-Elektronik Mühendisliği ve
+                Bilgisayar Mühendisliği (ÇAP) öğrencisiyim. Teknoloji, girişimcilik ve
+                mühendislik projeleri üzerine çalışıyorum. Güncel müsaitlik durumumu
+                <strong>Takvim</strong> sekmesinden görebilir, kendi etkinlik planlarınızı
+                <strong>Plan & Notlar</strong> bölümüne kaydedebilir ve bana ulaşmak için
+                <strong>Hesaplar</strong> sekmesindeki bağlantıları kullanabilirsiniz.
+            </p>
+        </section>
+
+        <!-- 2. Takvim -->
+        <section id="calendar" class="card tab-content">
+            <div class="calendar-header">
+                <h2>Müsaitlik Takvimim</h2>
+                <div class="month-nav">
+                    <button id="prevMonth" aria-label="Önceki Ay">&#8592;</button>
+                    <span id="monthYear"></span>
+                    <button id="nextMonth" aria-label="Sonraki Ay">&#8594;</button>
+                </div>
+            </div>
+
+            <div class="legend">
+                <span><i class="dot free"></i> Boş</span>
+                <span><i class="dot busy"></i> Dolu</span>
+            </div>
+
+            <div class="weekdays">
+                <div>Pzt</div>
+                <div>Sal</div>
+                <div>Çar</div>
+                <div>Per</div>
+                <div>Cum</div>
+                <div>Cmt</div>
+                <div>Paz</div>
+            </div>
+            <div class="days" id="calendarDays"></div>
+
+            <p id="selectedInfo" class="info-text">
+                Durumunu görmek için takvimden bir güne tıklayın.
+            </p>
+        </section>
+
+        <!-- 3. Plan & Notlar -->
+        <section id="plans" class="card tab-content">
+            <h2>Plan & Notlar</h2>
+            <form id="planForm" class="plan-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="planDate">Tarih</label>
+                        <input type="date" id="planDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="planTime">Saat</label>
+                        <input type="time" id="planTime" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="planText">Etkinlik Planı</label>
+                    <textarea id="planText" rows="3" maxlength="300" placeholder="Etkinlik planınızı veya notunuzu yazın..." required></textarea>
+                    <div class="char-count"><span id="charCount">0</span> / 300</div>
+                </div>
+
+                <button type="submit" class="btn submit-btn">Planı Kaydet</button>
+            </form>
+
+            <div class="plan-list-wrapper">
+                <h3>Kayıtlı Planlar</h3>
+                <div id="planList" class="plan-list"></div>
+            </div>
+        </section>
+
+        <!-- 4. Hesaplar -->
+        <section id="accounts" class="card tab-content">
+            <h2>Sosyal Medya Hesaplarım</h2>
+            <p class="bio">Bana aşağıdaki bağlantılardan ulaşabilirsiniz:</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/KULLANICI_ADIN" target="_blank" rel="noopener noreferrer" class="btn linkedin">
+                    LinkedIn
+                </a>
+                <a href="https://www.instagram.com/KULLANICI_ADIN" target="_blank" rel="noopener noreferrer" class="btn instagram">
+                    Instagram
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Yusuf Demirbaş • demirbasyusuf.com</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
